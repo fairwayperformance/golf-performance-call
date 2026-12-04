@@ -1,4 +1,8 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/free-assessment", "destination": "https://go.fairwayperformance.com/assessment", "permanent": false },
+    { "source": "/self-assessment", "destination": "https://go.fairwayperformance.com/assessment/videos", "permanent": false }
+  ]
 }
